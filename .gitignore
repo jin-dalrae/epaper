@@ -1,0 +1,7 @@
+# Generated scratch: local tool installs, caches, build outputs
+tools/.dl/
+.npm-cache/
+out/
+out-selftest/
+assets/cover.rgb
+.DS_Store
